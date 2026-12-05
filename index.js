@@ -15,7 +15,7 @@ export default {
       }
 
       return Response.json({
-        pesan: `Halo, ${nama}! Selamat datang di aplikasi saya!.`
+        pesan: `Halo, ${nama}! Selamat datang di aplikasi saya.`
       });
     }
 
